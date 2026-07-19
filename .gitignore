@@ -1,0 +1,6 @@
+bin/
+obj/
+program.cs/
+appsettings.development.json/
+appsettings.json/
+test.csproj/
